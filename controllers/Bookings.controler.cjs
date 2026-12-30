@@ -16,11 +16,15 @@ exports.getMyBookings = async function(req,res){
 
 exports.getAttendance=async function(req,res){
     try{
+     if(req.user.role==="organizer"||req.user.role==="admin"){
         let eventId=req.params.id
         let bookings = await bookingSchema.find({eventId:eventId}).populate('userId')
         return res.json({message:"attendance fetched",attendance:bookings})
 
-            }catch(error){
+     }else{
+             return res.status(403).json({message:"forbidden"})
+            }
+    }catch(error){
       console.log("error:",error)
     }
 }

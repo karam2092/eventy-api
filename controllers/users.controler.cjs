@@ -6,7 +6,7 @@ exports.login=async(req,res)=>{
     try{
         let user = await userSchema.findOne({email:req.body.email})
         if(!user || !user.comparePassword(req.body.password)){
-            return res.status(401).json({message:"invalid email or password"}) 
+            return res.status(401).json({message:"Invalid email or password"}) 
          }
     
         const token = jwt.sign({_id:user._id ,email:user.email ,name:user.name ,role:user.role},process.env.JWT_SECRET)

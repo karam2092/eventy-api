@@ -8,7 +8,7 @@ const router=express.Router()
 //login
 router.post("/api/login",userController.login)
 
-//register
+//Register
 router.post("/api/register",userController.register)
 
 module.exports = router

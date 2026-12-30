@@ -6,7 +6,7 @@ module.exports = (req,res,next)=>{
     const token = fullToken?.split(' ')[1]
 
     if(!token){res.status(403).send("Access Denied")}
-    const decodedToken = jwt.verify(token,"secret")
+    const decodedToken = jwt.verify(token,process.env.JWT_SECRET)
     req.user =decodedToken
 
     next()

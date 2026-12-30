@@ -24,6 +24,6 @@ connectToDB()
 
 
 app.listen(process.env.port,()=>{
-    console.log(`server started on port ${process.env.port}`)
+    console.log(`Server started on port ${process.env.port}`)
 })
 
