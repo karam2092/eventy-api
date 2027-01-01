@@ -22,6 +22,9 @@ connectToDB()
 
 
 
+app.use(function(req,res){
+    res.status(404).send({url:req.originalUrl + ' not found'})
+})
 
 app.listen(process.env.port,()=>{
     console.log(`Server started on port ${process.env.port}`)
