@@ -3,11 +3,4 @@ node_modules/
 
 # Environment variables
 .env
-.env.*
 
-# Logs
-*.log
-
-# OS
-.DS_Store
-Thumbs.db

@@ -1,0 +1,328 @@
+{
+  "info": {
+    "_postman_id": "59af1f55-9e11-437e-a1b3-4366d13fef34",
+    "name": "eventy_api_with_postman",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54442712",
+    "_collection_link": "https://go.postman.co/collection/54442712-59af1f55-9e11-437e-a1b3-4366d13fef34?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "eventy_api",
+      "item": [
+        {
+          "name": "localhost:7000/api/events",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0qjq}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Front Development Workshop\",\r\n  \"city\": \" New Mansoura\",\r\n  \"description\": \"A practical workshop covering Node.js, Express.js, MongoDB, and REST API development.\",\r\n  \"date\": \"2026-02-15T10:00:00.000Z\",\r\n  \"location\": \"New Mansoura University\",\r\n  \"capacity\": 2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:7000/api/events",
+              "host": [
+                "localhost"
+              ],
+              "port": "7000",
+              "path": [
+                "api",
+                "events"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "localhost:7000/api/events",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_1ef0}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:7000/api/events?date=2027-03-15T10:00:00.000Z&city=Cairo",
+              "host": [
+                "localhost"
+              ],
+              "port": "7000",
+              "path": [
+                "api",
+                "events"
+              ],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2027-03-15T10:00:00.000Z"
+                },
+                {
+                  "key": "city",
+                  "value": "Cairo"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "localhost:7000/api/events/6b37ed22fc4a4b8db33576cb/book",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_13nc}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"userId\":\"6b0c3d062913b700b96412bc\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:7000/api/events/6b37ed22fc4a4b8db33576cb/book",
+              "host": [
+                "localhost"
+              ],
+              "port": "7000",
+              "path": [
+                "api",
+                "events",
+                "6b37ed22fc4a4b8db33576cb",
+                "book"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "localhost:7000/api/my-bookings",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_01ha}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{    \r\n    \"userId\":\"6b0c3d8e2913b700b96412c0\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:7000/api/my-bookings",
+              "host": [
+                "localhost"
+              ],
+              "port": "7000",
+              "path": [
+                "api",
+                "my-bookings"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "localhost:7000/api/events/6b32d9895f9cbbb2724e2933/attendees",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:7000/api/events/6b32d9895f9cbbb2724e2933/attendees",
+              "host": [
+                "localhost"
+              ],
+              "port": "7000",
+              "path": [
+                "api",
+                "events",
+                "6b32d9895f9cbbb2724e2933",
+                "attendees"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "localhost:7000/api/bookings/6b37ef60fc4a4b8db33576ce",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0u9q}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "localhost:7000/api/bookings/6b37ef60fc4a4b8db33576ce",
+              "host": [
+                "localhost"
+              ],
+              "port": "7000",
+              "path": [
+                "api",
+                "bookings",
+                "6b37ef60fc4a4b8db33576ce"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "localhost:7000/api/login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"ali@gmail.com\",\r\n    \"password\": \"1234\"\r\n    \r\n\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:7000/api/login",
+              "host": [
+                "localhost"
+              ],
+              "port": "7000",
+              "path": [
+                "api",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "localhost:7000/api/register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Mohamed Karam\",\r\n  \"email\": \"karam@example.com\",\r\n  \"role\": \"organizer\",\r\n  \"phone\": \"01012345678\",\r\n  \"password\": \"1234\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:7000/api/register",
+              "host": [
+                "localhost"
+              ],
+              "port": "7000",
+              "path": [
+                "api",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_0qjq",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_1ef0",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_13nc",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_01ha",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0u9q",
+      "secret": true
+    }
+  ]
+}
